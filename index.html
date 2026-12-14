@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광석마켓 · 홈페이지 샘플 3종</title>
+<meta name="description" content="소상공인·1인 사업자를 위한 홈페이지 샘플 세 가지를 한곳에 모았습니다. 농장, 식당, 공방.">
+<meta name="theme-color" content="#FBF6EE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="광석마켓 홈페이지 샘플">
+<meta property="og:title" content="광석마켓 · 홈페이지 샘플 3종">
+<meta property="og:description" content="농장·식당·공방, 세 가지 분위기의 홈페이지 샘플을 직접 열어 보세요.">
+<meta property="og:image" content="https://kimkwongcosuk.github.io/samples/01-farm-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF6EE;
+    --card:#FFFDF8;
+    --ink:#3B3229;
+    --ink-soft:#6E6152;
+    --line:#E6DCCB;
+    --accent:#8A6A45;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:72px 22px 88px;}
+  header{text-align:center;margin-bottom:54px;}
+  .eyebrow{
+    display:inline-block;
+    font-size:13px;
+    letter-spacing:.22em;
+    color:var(--accent);
+    margin-bottom:18px;
+  }
+  h1{
+    font-family:'Gowun Batang',serif;
+    font-weight:700;
+    font-size:clamp(28px,4.4vw,42px);
+    line-height:1.35;
+    margin:0 0 18px;
+    letter-spacing:-.01em;
+  }
+  header p{
+    margin:0 auto;
+    max-width:34em;
+    color:var(--ink-soft);
+    font-size:15.5px;
+  }
+  .rule{
+    width:44px;height:1px;background:var(--line);
+    margin:34px auto 0;
+  }
+  .cards{display:grid;gap:26px;grid-template-columns:1fr;}
+  @media (min-width:760px){.cards{grid-template-columns:repeat(3,1fr);}}
+  .card{
+    display:flex;flex-direction:column;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+    text-decoration:none;
+    color:inherit;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover,.card:focus-visible{
+    transform:translateY(-3px);
+    box-shadow:0 12px 28px rgba(90,72,50,.12);
+    outline:none;
+  }
+  .thumb{
+    display:block;
+    aspect-ratio:1200/630;
+    width:100%;
+    object-fit:cover;
+    background:#EFE6D6;
+    border-bottom:1px solid var(--line);
+  }
+  .body{padding:22px 22px 26px;}
+  .tag{
+    font-size:12px;
+    letter-spacing:.16em;
+    color:var(--accent);
+    margin-bottom:10px;
+  }
+  .name{
+    font-family:'Gowun Batang',serif;
+    font-weight:700;
+    font-size:20px;
+    line-height:1.45;
+    margin:0 0 8px;
+  }
+  .desc{
+    margin:0;
+    color:var(--ink-soft);
+    font-size:14.5px;
+  }
+  .go{
+    margin-top:18px;
+    font-size:14px;
+    color:var(--accent);
+  }
+  .go span{border-bottom:1px solid var(--accent);padding-bottom:2px;}
+  footer{
+    margin-top:58px;
+    padding-top:26px;
+    border-top:1px solid var(--line);
+    text-align:center;
+    font-size:13.5px;
+    color:var(--ink-soft);
+  }
+  footer strong{color:var(--ink);font-weight:400;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow">SAMPLE SITE</span>
+    <h1>가게의 하루를 그대로 담은<br>홈페이지, 세 가지</h1>
+    <p>농장·식당·공방. 업종마다 다른 분위기로 만든 샘플입니다. 카드를 누르면 실제 페이지가 열립니다.</p>
+    <div class="rule"></div>
+  </header>
+
+  <main class="cards">
+
+    <a class="card" href="01-farm-sample.html">
+      <img class="thumb" src="01-farm-og.png" alt="금산 햇살 깻잎농원 샘플 미리보기" loading="lazy">
+      <div class="body">
+        <div class="tag">농장 · 판매</div>
+        <h2 class="name">금산 햇살 깻잎농원</h2>
+        <p class="desc">새벽에 딴 잎을 그날 보내는 작은 농원. 꾸러미 안내와 전화 주문이 한눈에 보입니다.</p>
+        <div class="go"><span>페이지 열기 →</span></div>
+      </div>
+    </a>
+
+    <a class="card" href="02-cafe-sample.html">
+      <img class="thumb" src="02-cafe-og.png" alt="골목의 작은 식탁 온기 샘플 미리보기" loading="lazy">
+      <div class="body">
+        <div class="tag">식당 · 카페</div>
+        <h2 class="name">골목의 작은 식탁 · 온기</h2>
+        <p class="desc">시래기 된장국 한 그릇. 오늘의 메뉴와 영업시간, 오시는 길을 담았습니다.</p>
+        <div class="go"><span>페이지 열기 →</span></div>
+      </div>
+    </a>
+
+    <a class="card" href="03-studio-sample.html">
+      <img class="thumb" src="03-studio-og.png" alt="손끝 도자기 공방 샘플 미리보기" loading="lazy">
+      <div class="body">
+        <div class="tag">공방 · 클래스</div>
+        <h2 class="name">손끝 도자기 공방</h2>
+        <p class="desc">흙은 서두르지 않습니다. 원데이 클래스 안내와 예약 방법을 정리했습니다.</p>
+        <div class="go"><span>페이지 열기 →</span></div>
+      </div>
+    </a>
+
+  </main>
+
+  <footer>
+    <p><strong>광석마켓</strong>에서 만든 홈페이지 샘플입니다.<br>
+    사진과 글은 예시이며, 실제 가게 정보로 바꾸어 사용하실 수 있습니다.</p>
+  </footer>
+
+</div>
+</body>
+</html>
