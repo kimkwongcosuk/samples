@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결 · 1인 헤어살롱 · 한 번에 한 사람만</title>
+<meta name="description" content="충남 금산의 한 의자뿐인 미용실. 예약한 한 사람만을 위해 상담부터 마무리까지 원장이 직접 합니다. 커트·펌·염색 메뉴와 예약 안내.">
+<meta name="theme-color" content="#FFFCF7">
+<!-- 카카오톡·문자로 링크를 보냈을 때 뜨는 미리보기 카드 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="결 · 1인 헤어살롱">
+<meta property="og:title" content="결 · 1인 헤어살롱 · 한 번에 한 사람만">
+<meta property="og:description" content="한 의자, 한 사람. 상담부터 마무리까지 원장이 직접 합니다. 커트·펌·염색 메뉴와 예약 안내.">
+<meta property="og:image" content="https://kimkwongcosuk.github.io/samples/04-salon-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="따뜻한 조명 아래 놓인 한 개의 미용 의자와 둥근 거울">
+<!-- 인터넷 주소를 연결한 뒤에는 위 og:image 를 https://내주소/04-salon-og.png 처럼 전체 주소로 바꿔 주세요 -->
+<!-- <meta property="og:url" content="https://내주소.com/"> -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="결 · 1인 헤어살롱 · 한 번에 한 사람만">
+<meta name="twitter:description" content="한 의자, 한 사람. 상담부터 마무리까지 원장이 직접 합니다.">
+<meta name="twitter:image" content="04-salon-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23FFFCF7%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2726%27%20r%3D%2711%27%20fill%3D%27none%27%20stroke%3D%27%238E544C%27%20stroke-width%3D%272%27%2F%3E%3Cpath%20d%3D%27M32%2042v14M24%2052h16%27%20stroke%3D%27%238E544C%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%2F%3E%3Ccircle%20cx%3D%2747%27%20cy%3D%2745%27%20r%3D%272.6%27%20fill%3D%27%23BE9257%27%2F%3E%3Ccircle%20cx%3D%2717%27%20cy%3D%2745%27%20r%3D%272.6%27%20fill%3D%27%23BE9257%27%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HairSalon",
+      "@id": "#salon",
+      "name": "결 · 1인 헤어살롱",
+      "alternateName": "GYEOL HAIR SALON",
+      "description": "충남 금산의 한 의자뿐인 미용실. 예약한 한 사람만을 위해 상담부터 마무리까지 원장이 직접 합니다.",
+      "image": "04-salon-og.png",
+      "telephone": "+82-10-0000-0000",
+      "priceRange": "₩₩",
+      "currenciesAccepted": "KRW",
+      "paymentAccepted": "현금, 카드, 계좌이체",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "금산읍 중앙로 00 (샘플 주소)",
+        "addressLocality": "금산군",
+        "addressRegion": "충청남도",
+        "addressCountry": "KR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "10:00",
+          "closes": "19:00"
+        }
+      ],
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "충청남도 금산군" },
+        { "@type": "City", "name": "대전광역시" }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "커트", "description": "샴푸·드라이 포함, 상담 10분 포함" },
+          "price": "25000",
+          "priceCurrency": "KRW"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "펌", "description": "기본 펌, 2시간 30분 소요" },
+          "price": "60000",
+          "priceCurrency": "KRW"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "염색", "description": "뿌리 염색 45,000원, 전체 염색 55,000원부터" },
+          "price": "45000",
+          "priceCurrency": "KRW"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "클리닉", "description": "단백질 클리닉, 50분 소요" },
+          "price": "35000",
+          "priceCurrency": "KRW"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "예약 없이 가도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1인 살롱이라 예약 손님 사이에 빈 시간이 있으면 가능합니다. 다만 기다리지 않고 앉으시려면 오시기 전에 전화 한 통 주세요. 당일 예약은 오전 11시까지 받습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "커트만 해도 상담해 주시나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 커트 값에 10분 상담이 들어 있습니다. 얼굴형과 아침에 손질하는 습관을 먼저 여쭙고, 5분이면 되는 모양으로 잘라 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "펌은 얼마나 걸리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "머리 길이와 상태에 따라 다르지만 보통 2시간에서 2시간 30분입니다. 처음 오시는 분은 30분을 더 잡아 두시는 편이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주차할 곳이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가게 앞에 한 대, 걸어서 3분 거리에 공영주차장이 있습니다. 골목이 좁아 큰 차는 공영주차장을 권합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "예약을 취소하면 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "하루 전 오후 6시까지 알려 주시면 됩니다. 당일 취소는 다음 예약 때 5,000원이 더해집니다. 갑작스러운 사정은 말씀해 주시면 조정해 드립니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --paper:#FFFCF7;
+    --paper-2:#F8EFE1;
+    --paper-3:#F1E4D0;
+    --ink:#3A322A;
+    --ink-soft:#6C6157;
+    --ink-faint:#9A9082;
+    --line:rgba(58,50,42,.16);
+    --line-soft:rgba(58,50,42,.08);
+    --rose:#B7736A;
+    --rose-deep:#7C4A44;
+    --gold:#BE9257;
+    --serif:'Gowun Batang','Nanum Myeongjo','Noto Serif KR','Noto Serif CJK KR',serif;
+    --sans:'Gowun Dodum','Noto Sans KR','Noto Sans CJK KR',sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:16px;line-height:1.85;
+    -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.045;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>");
+  }
+  a{color:inherit;text-decoration:none}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 40px}
+
+  /* 상단 띠 */
+  .topbar{border-bottom:1px solid var(--line-soft);font-size:12.5px;color:var(--ink-faint);letter-spacing:.02em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:44px;gap:20px}
+  .topbar b{font-weight:400;color:var(--ink-soft)}
+
+  /* 머리 */
+  header.site{padding:34px 0 30px}
+  header.site .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand .mark{
+    width:38px;height:38px;border-radius:50%;border:1px solid var(--rose-deep);
+    display:grid;place-items:center;font-family:var(--serif);font-size:15px;color:var(--rose-deep);letter-spacing:-.04em
+  }
+  .brand .name{font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:-.01em;line-height:1.3}
+  .brand .name span{display:block;font-family:var(--sans);font-weight:400;font-size:11.5px;color:var(--ink-faint);letter-spacing:.18em;margin-top:3px}
+  nav.main{display:flex;gap:26px;font-size:14px;color:var(--ink-soft)}
+  nav.main a{padding-bottom:2px;border-bottom:1px solid transparent;transition:border-color .3s,color .3s}
+  nav.main a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+
+  /* 표지 */
+  .hero{padding:26px 0 92px}
+  .hero .wrap{display:grid;grid-template-columns:1.03fr .97fr;gap:70px;align-items:center}
+  .eyebrow{font-size:12.5px;letter-spacing:.16em;color:var(--ink-faint);display:flex;align-items:center;gap:10px;margin:0 0 26px}
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold)}
+  h1{font-family:var(--serif);font-weight:400;font-size:42px;line-height:1.62;letter-spacing:-.015em;margin:0 0 26px;text-wrap:balance}
+  h1 em{font-style:normal;position:relative;white-space:nowrap}
+  h1 em svg{position:absolute;left:0;right:0;bottom:-9px;width:100%;height:9px;overflow:visible}
+  .lede{font-size:16.5px;line-height:2;color:var(--ink-soft);max-width:30em;margin:0 0 34px}
+  .cta-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--rose-deep);color:#FFFCF7;padding:15px 26px;border-radius:2px;font-size:15px;transition:background .3s}
+  .btn:hover{background:#683B36}
+  .btn svg{width:15px;height:15px}
+  .link-quiet{font-size:14.5px;color:var(--ink-soft);border-bottom:1px solid var(--line);padding-bottom:3px;transition:border-color .3s,color .3s}
+  .link-quiet:hover{color:var(--rose-deep);border-bottom-color:var(--rose-deep)}
+  .hero-note{margin:28px 0 0;font-size:13px;color:var(--ink-faint)}
+  .hero-note b{color:var(--rose-deep);font-weight:400}
+
+  figure.hero-photo{margin:0;position:relative}
+  .frame{background:#FFFDF8;padding:11px;box-shadow:0 26px 50px -34px rgba(58,50,42,.55),0 2px 0 rgba(58,50,42,.05)}
+  .frame svg{width:100%;height:auto;border-radius:1px}
+  figcaption{margin-top:14px;font-family:var(--serif);font-size:12.5px;color:var(--ink-faint);text-align:right;letter-spacing:.02em}
+  .stamp{
+    position:absolute;left:-26px;bottom:48px;width:88px;height:88px;border-radius:50%;
+    border:1.5px solid rgba(124,74,68,.72);color:rgba(124,74,68,.92);
+    display:grid;place-items:center;text-align:center;transform:rotate(-9deg);
+    background:var(--paper);box-shadow:0 0 0 3px var(--paper);font-family:var(--serif);line-height:1.2
+  }
+  .stamp span{font-size:17px;display:block;padding-top:2px}
+  .stamp small{font-size:9px;letter-spacing:.12em;display:block;margin-top:3px}
+
+  /* 공통 섹션 */
+  section{padding:88px 0;border-top:1px solid var(--line-soft)}
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:44px}
+  .sec-num{font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.1em;flex:none}
+  h2{font-family:var(--serif);font-weight:400;font-size:29px;line-height:1.6;letter-spacing:-.01em;margin:0}
+
+  /* 원장 이야기 */
+  .story{display:grid;grid-template-columns:200px 1fr;gap:56px}
+  .story .aside{font-size:13px;color:var(--ink-faint);line-height:2}
+  .story .aside b{display:block;font-family:var(--serif);font-size:14px;color:var(--ink-soft);font-weight:400;margin-bottom:8px}
+  .story .aside + .aside{margin-top:20px}
+  .story .body{max-width:650px}
+  .story p{margin:0 0 22px;font-size:16px;line-height:2.05;color:#463E35}
+  .story p:first-child{font-family:var(--serif);font-size:21px;line-height:1.9;color:var(--ink);margin-bottom:30px}
+  .story .sign{font-family:var(--serif);font-size:15px;color:var(--ink-soft);margin-top:34px;text-align:right}
+  .story .sign small{display:block;font-family:var(--sans);font-size:11.5px;color:var(--ink-faint);letter-spacing:.08em;margin-top:4px}
+
+  /* 메뉴판 */
+  .menu-band{background:var(--paper-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .menu-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;align-items:start}
+  table.menu{width:100%;border-collapse:collapse;font-size:15px}
+  table.menu thead th{
+    font-family:var(--sans);font-weight:400;font-size:11.5px;letter-spacing:.14em;color:var(--ink-faint);
+    text-align:left;padding:0 0 12px;border-bottom:1px solid var(--line)
+  }
+  table.menu thead th.num{text-align:right}
+  table.menu tbody td{padding:19px 0;border-bottom:1px solid var(--line-soft);vertical-align:baseline}
+  table.menu tbody tr:first-child td{padding-top:22px}
+  table.menu .nm{font-family:var(--serif);font-size:18.5px;letter-spacing:-.01em}
+  table.menu .nm small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink-soft);margin-top:5px;line-height:1.7}
+  table.menu .time{width:104px;text-align:right;font-size:12.5px;color:var(--ink-faint);white-space:nowrap}
+  table.menu .amt{width:132px;text-align:right;font-family:var(--serif);font-size:18.5px;white-space:nowrap}
+  table.menu .amt small{font-family:var(--sans);font-size:12px;color:var(--ink-faint);margin-left:1px}
+  .notes{margin:28px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--ink-soft);line-height:1.95}
+  .notes li{position:relative;padding-left:14px}
+  .notes li::before{content:"·";position:absolute;left:0;color:var(--gold)}
+  .aside-card{background:#FFFDF8;border:1px solid var(--line-soft);padding:28px 26px}
+  .aside-card h4{font-family:var(--serif);font-size:15px;margin:0 0 14px;font-weight:700}
+  .aside-card p{margin:0 0 12px;font-size:13px;line-height:1.95;color:var(--ink-soft)}
+  .aside-card p:last-child{margin-bottom:0}
+  .aside-card .tiny{font-size:12px;color:var(--ink-faint);line-height:1.85}
+
+  /* 예약 */
+  .methods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .method{border:1px solid var(--line);background:#FFFDF8;padding:28px 24px 26px;display:flex;flex-direction:column;gap:10px}
+  .method .ico{width:34px;height:34px;color:var(--rose-deep);margin-bottom:2px}
+  .method .k{font-size:11.5px;letter-spacing:.14em;color:var(--ink-faint)}
+  .method h3{font-family:var(--serif);font-size:18px;font-weight:700;margin:0;line-height:1.6}
+  .method p{margin:0;font-size:13.5px;line-height:1.9;color:var(--ink-soft)}
+  .method .v{margin-top:auto;padding-top:12px;font-family:var(--serif);font-size:15px;color:var(--rose-deep)}
+  .policy{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;border-top:1px solid var(--line)}
+  .policy div{padding:22px 26px 4px 0;border-bottom:1px solid var(--line-soft)}
+  .policy .k{display:block;font-size:11.5px;letter-spacing:.12em;color:var(--ink-faint);margin-bottom:6px}
+  .policy .v{font-size:14px;line-height:1.9;color:#463E35}
+  .policy .v b{font-weight:400;color:var(--rose-deep)}
+
+  /* 오시는 길 */
+  .place{display:grid;grid-template-columns:1.02fr .98fr;gap:60px;align-items:start}
+  .place .frame{padding:9px;background:#FFFDF8}
+  .place .frame svg{width:100%;height:auto}
+  .place figcaption{text-align:left;font-size:12px;line-height:1.8;margin-top:12px}
+  .phone-big{font-family:var(--serif);font-size:31px;color:var(--ink);display:inline-block;margin:2px 0 6px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .phone-big:hover{border-bottom-color:var(--rose-deep);color:var(--rose-deep)}
+  .place .col p{margin:0 0 18px;font-size:14.5px;color:var(--ink-soft);line-height:2}
+  .kv{margin:22px 0 0;border-top:1px solid var(--line-soft)}
+  .kv div{display:grid;grid-template-columns:88px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line-soft);font-size:14px}
+  .kv .k{color:var(--ink-faint);font-size:12.5px}
+  .kv .v{color:#463E35}
+  .hours{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+  .hours th,.hours td{padding:9px 0;border-bottom:1px solid var(--line-soft);text-align:left;font-weight:400}
+  .hours th{font-size:12.5px;color:var(--ink-faint);width:44%}
+  .hours td{font-family:var(--serif);font-size:14.5px}
+
+  /* FAQ */
+  .faq-grid{display:grid;grid-template-columns:.66fr 1.34fr;gap:64px;align-items:start}
+  .faq-aside p{margin:0 0 14px;font-size:13.5px;line-height:1.95;color:var(--ink-soft)}
+  .faq-aside .tel-line{font-family:var(--serif);font-size:17px;color:var(--ink)}
+  .faq-list{border-top:1px solid var(--line)}
+  .faq-item{border-bottom:1px solid var(--line-soft)}
+  .faq-item summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:20px 0;font-family:var(--serif);font-size:17px;line-height:1.65;letter-spacing:-.01em;transition:color .25s}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary:hover{color:var(--rose-deep)}
+  .faq-item summary .q{flex:none;font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--rose-deep);font-weight:500}
+  .faq-item summary .mark{margin-left:auto;flex:none;font-family:var(--sans);font-size:19px;line-height:1;color:var(--ink-faint);transition:transform .25s}
+  .faq-item[open] summary .mark{transform:rotate(45deg)}
+  .faq-item .a{margin:0;padding:2px 0 24px 33px;max-width:42em;font-size:14.5px;line-height:2;color:var(--ink-soft)}
+
+  /* 푸터 */
+  footer{padding:52px 0 46px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-faint);line-height:1.95}
+  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  footer .fname{font-family:var(--serif);font-size:15px;color:var(--ink-soft);display:block;margin-bottom:6px}
+  .disclaimer{margin-top:34px;padding-top:20px;border-top:1px dashed var(--line);font-size:11.5px;color:#A79C8E;line-height:1.9}
+
+  /* 반응형 */
+  @media (max-width:960px){
+    .hero .wrap{grid-template-columns:1fr;gap:52px}
+    figure.hero-photo{order:-1;max-width:520px}
+    .stamp{left:-10px;bottom:14px;width:78px;height:78px}
+    .stamp span{font-size:15px}
+    .stamp small{font-size:8.5px}
+    .story{grid-template-columns:1fr;gap:26px}
+    .story .aside{display:flex;gap:26px;flex-wrap:wrap}
+    .story .aside + .aside{margin-top:0}
+    .menu-layout{grid-template-columns:1fr;gap:36px}
+    .methods{grid-template-columns:1fr;gap:16px}
+    .policy{grid-template-columns:1fr 1fr}
+    .place{grid-template-columns:1fr;gap:40px}
+    .faq-grid{grid-template-columns:1fr;gap:28px}
+    .faq-aside{display:flex;gap:8px 28px;flex-wrap:wrap;align-items:baseline}
+  }
+  @media (max-width:840px){ nav.main a.nav-faq{display:none} }
+  @media (max-width:640px){
+    .wrap{padding:0 22px}
+    h1{font-size:30px;line-height:1.66}
+    h2{font-size:22.5px}
+    .hero{padding:12px 0 64px}
+    section{padding:60px 0}
+    .topbar .wrap{justify-content:center;gap:14px;font-size:11.5px}
+    .topbar .addr{display:none}
+    nav.main{gap:16px;font-size:12.5px;width:100%;justify-content:space-between;padding-top:6px;border-top:1px solid var(--line-soft);margin-top:4px}
+    header.site{padding:24px 0 18px}
+    table.menu .nm{font-size:16.5px}
+    table.menu .amt{font-size:16.5px;width:104px}
+    table.menu .time{display:none}
+    .policy{grid-template-columns:1fr}
+    .phone-big{font-size:26px}
+    .story p{font-size:15px}
+    .story p:first-child{font-size:18.5px}
+    .faq-item summary{font-size:15.5px;gap:10px;padding:17px 0}
+    .faq-item .a{padding-left:24px;padding-bottom:20px;font-size:14px}
+    .frame{padding:8px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="addr"><b>충남 금산군 금산읍</b> · 한 의자, 예약제 살롱</div>
+    <div>화–토 오전 10시 – 오후 7시 · <b>010-0000-0000</b></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark">결</span>
+      <span class="name">결 · 1인 헤어살롱<span>GYEOL HAIR SALON · GEUMSAN</span></span>
+    </a>
+    <nav class="main">
+      <a href="#story">원장 이야기</a>
+      <a href="#menu">메뉴</a>
+      <a href="#book">예약 안내</a>
+      <a href="#place">오시는 길</a>
+      <a href="#faq" class="nav-faq">자주 묻는 질문</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <p class="eyebrow">한 의자, 예약제</p>
+      <h1>한 번에 한 사람만.<br>머리보다<br><em>이야기를 먼저<svg viewBox="0 0 200 9" preserveAspectRatio="none"><path d="M2,5.5 C48,2 92,7.5 138,4.2 C162,2.6 182,5 198,3.6" fill="none" stroke="#7C4A44" stroke-width="1.6" stroke-linecap="round" opacity=".5"/></svg></em> 듣습니다.</h1>
+      <p class="lede">
+        손님이 셋이면 의자도 셋이어야 하지만, 저는 하나로 두었습니다.<br>
+        그 대신 앉으신 동안은 제가 다른 일을 하지 않습니다.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="tel:010-0000-0000">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z" stroke-linejoin="round"/></svg>
+          전화로 예약하기
+        </a>
+        <a class="link-quiet" href="#book">네이버 예약 보기 &nbsp;→</a>
+      </div>
+      <p class="hero-note">당일 예약은 <b>오전 11시</b>까지 받습니다. 일요일·월요일은 쉽니다.</p>
+    </div>
+
+    <figure class="hero-photo">
+      <div class="frame">
+        <svg viewBox="0 0 800 620" role="img" aria-label="따뜻한 조명 아래 둥근 거울과 한 개의 의자가 놓인 살롱 내부 그림">
+          <defs>
+            <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F7ECDC"/><stop offset="1" stop-color="#EEDFC9"/>
+            </linearGradient>
+            <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFEFD2" stop-opacity=".85"/><stop offset="1" stop-color="#FFEFD2" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FDF6E9"/><stop offset="1" stop-color="#EFE0CB"/>
+            </linearGradient>
+            <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E4D2B9"/><stop offset="1" stop-color="#D8C3A6"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="620" fill="url(#wall)"/>
+          <rect y="432" width="800" height="188" fill="url(#floor)"/>
+          <rect y="430" width="800" height="4" fill="#CBB394" opacity=".55"/>
+          <!-- 창으로 들어오는 오후 빛 -->
+          <path d="M0 0 L150 0 L392 432 L96 432 Z" fill="#FFF8E9" opacity=".5"/>
+          <path d="M0 0 L150 0 L392 432 L96 432 Z" fill="url(#glow)"/>
+          <!-- 창 -->
+          <rect x="40" y="58" width="150" height="240" fill="#FBF3E4" stroke="#B49A7C" stroke-width="2.4"/>
+          <line x1="115" y1="58" x2="115" y2="298" stroke="#B49A7C" stroke-width="2"/>
+          <line x1="40" y1="178" x2="190" y2="178" stroke="#B49A7C" stroke-width="2"/>
+          <rect x="48" y="66" width="59" height="104" fill="#F7DFC0" opacity=".7"/>
+          <!-- 둥근 거울 -->
+          <circle cx="516" cy="244" r="152" fill="#DCC6A9" opacity=".5"/>
+          <circle cx="516" cy="244" r="144" fill="url(#mirror)" stroke="#8A7256" stroke-width="3"/>
+          <circle cx="516" cy="244" r="132" fill="none" stroke="#C6AC8A" stroke-width="1" opacity=".8"/>
+          <!-- 거울에 비친 창 -->
+          <path d="M462 176 L566 176 L548 306 L446 306 Z" fill="#FFFAF0" opacity=".9"/>
+          <line x1="514" y1="176" x2="497" y2="306" stroke="#D9C3A4" stroke-width="1.6"/>
+          <line x1="455" y1="240" x2="557" y2="240" stroke="#D9C3A4" stroke-width="1.6"/>
+          <!-- 선반 -->
+          <rect x="624" y="300" width="132" height="7" rx="2" fill="#B39A7B"/>
+          <rect x="640" y="264" width="15" height="36" rx="4" fill="#C08C6E"/>
+          <rect x="661" y="254" width="13" height="46" rx="3" fill="#8C7A5E"/>
+          <rect x="680" y="270" width="16" height="30" rx="4" fill="#B7736A"/>
+          <rect x="703" y="258" width="12" height="42" rx="3" fill="#A99372"/>
+          <path d="M726 300c-9-14-3-40 8-46 8 16 8 36-8 46z" fill="#8C9A72"/>
+          <!-- 작업대 -->
+          <rect x="352" y="360" width="330" height="14" rx="3" fill="#B08F69"/>
+          <rect x="366" y="374" width="10" height="58" fill="#9C7C58"/>
+          <rect x="656" y="374" width="10" height="58" fill="#9C7C58"/>
+          <!-- 작업대 위 가위와 빗 -->
+          <g stroke="#7A6A56" stroke-width="3" fill="none" stroke-linecap="round">
+            <path d="M398 352 L432 340"/><path d="M398 352 L430 356"/>
+            <circle cx="393" cy="353" r="6" fill="#FDF7EA"/><circle cx="396" cy="341" r="6" fill="#FDF7EA"/>
+          </g>
+          <rect x="470" y="342" width="74" height="10" rx="2" fill="#8E7A60"/>
+          <g stroke="#C9B392" stroke-width="1.4"><line x1="476" y1="342" x2="476" y2="352"/><line x1="486" y1="342" x2="486" y2="352"/><line x1="496" y1="342" x2="496" y2="352"/><line x1="506" y1="342" x2="506" y2="352"/><line x1="516" y1="342" x2="516" y2="352"/><line x1="526" y1="342" x2="526" y2="352"/><line x1="536" y1="342" x2="536" y2="352"/></g>
+          <!-- 스툴(의자) -->
+          <g>
+            <rect x="536" y="404" width="120" height="26" rx="13" fill="#8E5A50"/>
+            <rect x="536" y="404" width="120" height="10" rx="5" fill="#A26A5E"/>
+            <rect x="578" y="430" width="12" height="86" fill="#6E4A42"/>
+            <ellipse cx="596" cy="522" rx="58" ry="10" fill="#6E4A42" opacity=".55"/>
+            <path d="M536 430 L500 500" stroke="#6E4A42" stroke-width="6" stroke-linecap="round"/>
+            <path d="M660 430 L696 500" stroke="#6E4A42" stroke-width="6" stroke-linecap="round"/>
+          </g>
+          <!-- 걸이 팔레트와 수건 -->
+          <rect x="212" y="332" width="6" height="120" fill="#B39A7B"/>
+          <rect x="180" y="332" width="70" height="6" rx="3" fill="#B39A7B"/>
+          <path d="M196 338h34l4 66h-42z" fill="#F6EADA" stroke="#DCC7AB" stroke-width="1.2"/>
+          <path d="M222 338h34l3 52h-40z" fill="#E9D6BE" stroke="#D2BB9B" stroke-width="1.2"/>
+          <!-- 화분 -->
+          <path d="M100 470h96l-12 66h-72z" fill="#C08C6E"/>
+          <path d="M100 470h96l-3 14h-90z" fill="#B57F61"/>
+          <g fill="#7F8F63">
+            <path d="M148 470c-30-10-46-40-42-72 30 6 48 36 42 72z"/>
+            <path d="M148 470c26-14 34-46 24-76-26 12-36 44-24 76z"/>
+            <path d="M148 468c-8-28 2-56 22-70 12 24 4 52-22 70z" fill="#8E9C71"/>
+          </g>
+          <!-- 바닥 그림자 -->
+          <ellipse cx="290" cy="522" rx="210" ry="16" fill="#B79C7C" opacity=".28"/>
+        </svg>
+      </div>
+      <figcaption>창가 자리. 앉으시면 커피 한 잔부터 드립니다.</figcaption>
+      <div class="stamp"><span>한 의자</span><small>ONE&nbsp;CHAIR</small></div>
+    </figure>
+  </div>
+</div>
+
+<section id="story">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>원장 이야기</h2></div>
+    <div class="story">
+      <div class="aside">
+        <b>원장</b>김보라 (예시)<br>미용 경력 14년<br>대전·금산 5곳에서 일했습니다
+      </div>
+      <div class="body">
+        <p>
+          큰 미용실에서 십여 년을 일했습니다. 하루에 열 명, 스무 명.<br>
+          손님 얼굴을 기억하고 싶어도 다음 손님이 서성거리면 그럴 수가 없었습니다.
+        </p>
+        <p>
+          결은 그 마음을 고쳐 보려고 연 곳입니다. 의자를 하나로 줄이면 하루에 예약은 다섯 자리,
+          많아야 여섯 자리입니다. 대신 그 시간은 온전히 한 사람의 것이 됩니다.
+        </p>
+        <p>
+          잘라 드리기 전에 꼭 묻는 것이 있습니다. "아침에 몇 분 쓰실 수 있어요?"
+          아침에 5분이면 되는 머리는 5분으로 끝나야 출근길이 편합니다.
+          사진보다 손질 습관을 먼저 보고 자르는 이유입니다.
+        </p>
+        <p>
+          어머니처럼 머리를 감기 힘드신 분은 짧게, 힘을 들이지 않아도 되는 모양으로 권해 드립니다.
+          예쁜 것과 손이 덜 가는 것은 함께 갈 수 있다고 믿습니다.
+        </p>
+        <p class="sign">
+          결 · 김보라 올림
+          <small>GYEOL HAIR SALON</small>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu-band">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>메뉴와 값</h2></div>
+    <div class="menu-layout">
+      <div>
+        <table class="menu">
+          <thead>
+            <tr><th>시술</th><th class="time">소요 시간</th><th class="num">금액</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="nm">커트<small>샴푸·드라이·10분 상담 포함</small></td>
+              <td class="time">40분</td>
+              <td class="amt">25,000<small>원</small></td>
+            </tr>
+            <tr>
+              <td class="nm">레이어드 커트<small>긴 머리 층지기, 어깨 아래 기준</small></td>
+              <td class="time">50분</td>
+              <td class="amt">30,000<small>원</small></td>
+            </tr>
+            <tr>
+              <td class="nm">남성 커트<small>가위컷, 귀·목 정리 포함</small></td>
+              <td class="time">30분</td>
+              <td class="amt">20,000<small>원</small></td>
+            </tr>
+            <tr>
+              <td class="nm">펌<small>기본 펌, 모발 길이에 따라 달라집니다</small></td>
+              <td class="time">2시간 30분</td>
+              <td class="amt">60,000<small>원~</small></td>
+            </tr>
+            <tr>
+              <td class="nm">염색 · 뿌리<small>새치 커버, 3cm 이내</small></td>
+              <td class="time">1시간 30분</td>
+              <td class="amt">45,000<small>원</small></td>
+            </tr>
+            <tr>
+              <td class="nm">염색 · 전체<small>한 색으로 고를 때</small></td>
+              <td class="time">2시간</td>
+              <td class="amt">55,000<small>원~</small></td>
+            </tr>
+            <tr>
+              <td class="nm">클리닉<small>단백질 클리닉, 펌·염색과 함께 하면 5,000원 할인</small></td>
+              <td class="time">50분</td>
+              <td class="amt">35,000<small>원</small></td>
+            </tr>
+            <tr>
+              <td class="nm">앞머리 정리<small>다른 곳에서 자르신 머리도 괜찮습니다</small></td>
+              <td class="time">15분</td>
+              <td class="amt">5,000<small>원</small></td>
+            </tr>
+          </tbody>
+        </table>
+        <ul class="notes">
+          <li>모든 값에 샴푸와 드라이가 들어 있습니다. 따로 받지 않습니다.</li>
+          <li>어깨 아래 긴 머리는 길이 값 5,000–10,000원이 더해집니다.</li>
+          <li>처음 오시면 상담만 10분, 값은 받지 않습니다. 커트를 안 하셔도 괜찮습니다.</li>
+          <li>카드·현금·계좌이체 모두 됩니다. 현금 영수증도 드립니다.</li>
+        </ul>
+      </div>
+      <div class="aside-card">
+        <h4>처음 오시는 분께</h4>
+        <p>예약 시간 5분 전에 오시면 커피나 차 한 잔을 드리며 오늘 머리 이야기를 합니다.</p>
+        <p>사진을 가져오셔도 좋고, "그냥 편하게 해 주세요"도 좋습니다. 그 말에서 제가 먼저 읽는 건 아침에 쓰실 시간입니다.</p>
+        <p class="tiny">펌·염색은 모발 상태를 보고 그날 다시 안내드릴 수 있습니다. 무리한 시술은 권하지 않습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>예약은 세 가지 길로</h2></div>
+    <div class="methods">
+      <div class="method">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="7" width="22" height="20" rx="3"/><path d="M5 13h22M11 4v6M21 4v6"/><path d="M11 19h4M11 23h9" stroke-linecap="round"/></svg>
+        <span class="k">가장 빠른 길</span>
+        <h3>네이버 예약</h3>
+        <p>네이버에서 <b>결 헤어살롱</b>을 검색하시면 남은 시간이 보입니다. 원하는 시간을 골라 누르시면 끝납니다.</p>
+        <span class="v">예약 페이지 &nbsp;→</span>
+      </div>
+      <div class="method">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z"/><path d="M4 11l12 8 12-8" stroke-linecap="round"/></svg>
+        <span class="k">말로 하는 게 편하면</span>
+        <h3>카카오톡 채널</h3>
+        <p>채널 <b>@결헤어</b>로 "이번 주 금요일 오후 어때요?" 한 줄만 남겨 주세요. 확인하고 바로 답장 드립니다.</p>
+        <span class="v">@결헤어 &nbsp;→</span>
+      </div>
+      <div class="method">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5h4l2 5-2.5 2a15 15 0 0 0 7.5 7.5L22 17l5 2v4a2.5 2.5 0 0 1-2.8 2.5A21 21 0 0 1 6.5 7.8 2.5 2.5 0 0 1 9 5z" stroke-linejoin="round"/></svg>
+        <span class="k">급할 때</span>
+        <h3>전화</h3>
+        <p>시술 중에는 못 받을 수 있습니다. 그때는 문자를 남겨 주세요. 손님 머리 마무리하고 바로 연락드립니다.</p>
+        <span class="v">010-0000-0000</span>
+      </div>
+    </div>
+    <div class="policy">
+      <div><span class="k">예약 변경</span><span class="v">하루 전 오후 <b>6시</b>까지 전화·문자로 알려 주세요.</span></div>
+      <div><span class="k">당일 취소</span><span class="v">다음 예약 때 <b>5,000원</b>이 더해집니다. 아이가 아프거나 비가 많이 오는 날은 괜찮습니다.</span></div>
+      <div><span class="k">늦으실 때</span><span class="v">10분 넘게 늦으시면 <b>먼저 연락</b> 주세요. 다음 손님 시간을 조정하겠습니다.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="place">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>오시는 길</h2></div>
+    <div class="place">
+      <figure style="margin:0">
+        <div class="frame">
+          <svg viewBox="0 0 640 420" role="img" aria-label="금산읍 중앙로 골목에 있는 살롱 위치를 그린 약도">
+            <rect width="640" height="420" fill="#FBF2E3"/>
+            <g fill="#F1E4CE">
+              <rect x="24" y="34" width="196" height="118" rx="6"/>
+              <rect x="24" y="182" width="196" height="86" rx="6"/>
+              <rect x="24" y="296" width="150" height="96" rx="6"/>
+              <rect x="404" y="34" width="212" height="96" rx="6"/>
+              <rect x="404" y="160" width="120" height="120" rx="6"/>
+              <rect x="548" y="160" width="68" height="120" rx="6"/>
+              <rect x="404" y="308" width="212" height="84" rx="6"/>
+            </g>
+            <g stroke="#E0CEB2" stroke-width="1.4" fill="none">
+              <rect x="24" y="34" width="196" height="118" rx="6"/>
+              <rect x="24" y="182" width="196" height="86" rx="6"/>
+              <rect x="24" y="296" width="150" height="96" rx="6"/>
+              <rect x="404" y="34" width="212" height="96" rx="6"/>
+              <rect x="404" y="296" width="212" height="96" rx="6"/>
+            </g>
+            <!-- 큰길 -->
+            <path d="M0 172h640" stroke="#E8D6BA" stroke-width="34"/>
+            <path d="M0 172h640" stroke="#F6EBD8" stroke-width="26"/>
+            <path d="M0 172h640" stroke="#DCC7A6" stroke-width="1.4" stroke-dasharray="10 12"/>
+            <!-- 골목 -->
+            <path d="M300 0v420" stroke="#EBDAC0" stroke-width="26"/>
+            <path d="M300 0v420" stroke="#F9F0DF" stroke-width="18"/>
+            <text x="34" y="166" font-family="'Gowun Dodum',sans-serif" font-size="12" fill="#A2907A">금산중앙로</text>
+            <text x="308" y="400" font-family="'Gowun Dodum',sans-serif" font-size="12" fill="#A2907A">골목길</text>
+            <!-- 공영주차장 -->
+            <rect x="345" y="190" width="52" height="52" rx="4" fill="#E7DCC6" stroke="#D2C0A2"/>
+            <text x="371" y="223" text-anchor="middle" font-family="'Gowun Dodum',sans-serif" font-size="19" fill="#8A795F">P</text>
+            <!-- 가게 -->
+            <rect x="228" y="86" width="64" height="70" rx="3" fill="#FFFDF6" stroke="#8E5A50" stroke-width="2"/>
+            <rect x="228" y="86" width="64" height="16" fill="#B7736A" opacity=".35"/>
+            <text x="260" y="130" text-anchor="middle" font-family="'Gowun Batang',serif" font-size="20" fill="#7C4A44">결</text>
+            <path d="M260 156v22" stroke="#7C4A44" stroke-width="1.6"/>
+            <circle cx="260" cy="182" r="9" fill="#7C4A44" opacity=".18"/>
+            <circle cx="260" cy="182" r="4" fill="#7C4A44"/>
+            <!-- 버스 -->
+            <circle cx="402" cy="172" r="5" fill="#8A9A6E"/>
+            <text x="414" y="163" font-family="'Gowun Dodum',sans-serif" font-size="11.5" fill="#8A795F">버스 정류장 (도보 5분)</text>
+            <!-- 터미널 -->
+            <rect x="470" y="308" width="146" height="60" rx="4" fill="#F3E7D2" stroke="#DCC9AC"/>
+            <text x="543" y="344" text-anchor="middle" font-family="'Gowun Dodum',sans-serif" font-size="12.5" fill="#8A795F">금산터미널 (도보 7분)</text>
+            <text x="60" y="404" font-family="'Gowun Dodum',sans-serif" font-size="14" fill="#9A8870">* 약도는 샘플입니다</text>
+          </svg>
+        </div>
+        <figcaption>금산중앙로에서 골목으로 한 블록. 간판이 작으니 천천히 오세요.</figcaption>
+      </figure>
+      <div class="col">
+        <a class="phone-big" href="tel:010-0000-0000">010-0000-0000</a>
+        <p>전화를 못 받으면 문자나 카카오톡을 남겨 주세요. 시술 중에도 확인하는 대로 답장 드립니다.</p>
+        <div class="kv">
+          <div><span class="k">주소</span><span class="v">충남 금산군 금산읍 중앙로 00, 1층 (샘플)</span></div>
+          <div><span class="k">주차</span><span class="v">가게 앞 1대 · 공영주차장 도보 3분 (무료 1시간)</span></div>
+          <div><span class="k">버스</span><span class="v">금산터미널에서 도보 7분</span></div>
+          <div><span class="k">카카오톡</span><span class="v">채널 <b>@결헤어</b></span></div>
+        </div>
+        <table class="hours">
+          <tr><th>화 · 수 · 목 · 금</th><td>오전 10:00 – 오후 7:00</td></tr>
+          <tr><th>토요일</th><td>오전 10:00 – 오후 5:00</td></tr>
+          <tr><th>일요일 · 월요일</th><td>쉬는 날 (예약 문의는 받습니다)</td></tr>
+          <tr><th>점심시간</th><td>따로 없습니다. 다만 12:30–13:00은 전화만 받습니다.</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>자주 묻는 질문</h2></div>
+    <div class="faq-grid">
+      <div class="faq-aside">
+        <p>전화로 물어보셔도 됩니다. 시술 중에는 못 받을 수 있으니 문자나 카카오톡(<b>@결헤어</b>)을 남겨 주세요. 확인하는 대로 답장 드립니다.</p>
+        <p class="tel-line">010-0000-0000</p>
+        <p>화–토 오전 10시 – 오후 7시 · 일요일과 월요일은 쉽니다.</p>
+      </div>
+      <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span class="q">Q</span><span>예약 없이 가도 되나요?</span><span class="mark" aria-hidden="true">+</span></summary>
+        <p class="a">1인 살롱이라 예약 손님 사이에 빈 시간이 있으면 가능합니다. 다만 기다리지 않고 앉으시려면 오시기 전에 전화 한 통 주세요. 당일 예약은 오전 11시까지 받습니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q">Q</span><span>커트만 해도 상담해 주시나요?</span><span class="mark" aria-hidden="true">+</span></summary>
+        <p class="a">네. 커트 값에 10분 상담이 들어 있습니다. 얼굴형과 아침에 손질하는 습관을 먼저 여쭙고, 5분이면 되는 모양으로 잘라 드립니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q">Q</span><span>펌은 얼마나 걸리나요?</span><span class="mark" aria-hidden="true">+</span></summary>
+        <p class="a">머리 길이와 상태에 따라 다르지만 보통 2시간에서 2시간 30분입니다. 처음 오시는 분은 30분을 더 잡아 두시는 편이 좋습니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q">Q</span><span>주차할 곳이 있나요?</span><span class="mark" aria-hidden="true">+</span></summary>
+        <p class="a">가게 앞에 한 대, 걸어서 3분 거리에 공영주차장이 있습니다. 골목이 좁아 큰 차는 공영주차장을 권합니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q">Q</span><span>예약을 취소하면 어떻게 되나요?</span><span class="mark" aria-hidden="true">+</span></summary>
+        <p class="a">하루 전 오후 6시까지 알려 주시면 됩니다. 당일 취소는 다음 예약 때 5,000원이 더해집니다. 갑작스러운 사정은 말씀해 주시면 조정해 드립니다.</p>
+      </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span class="fname">결 · 1인 헤어살롱</span>
+      충남 금산군 금산읍 중앙로 00, 1층 (샘플 주소) · 원장 김보라 (예시) · 사업자등록번호 000-00-00000<br>
+      전화 010-0000-0000 · 카카오톡 @결헤어 · 화–토 오전 10시–오후 7시
+    </div>
+    <div style="text-align:right">
+      &copy; 2026 결 헤어살롱<br>
+      <span style="color:#B5AA9C">made with care</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="disclaimer">
+      이 페이지는 홈페이지 제작 포트폴리오용 샘플입니다. 상호·인물·주소·연락처·가격은 모두 예시이며 실제 업체가 아닙니다.
+      사진 대신 그림으로 그린 이미지를 넣었습니다.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
